@@ -1,0 +1,41 @@
+event_id,timestamp,account_id,ip_address,user_agent,device_id,country,language,status,session_id
+1,2026-12-07T10:15:08,user_52,192.0.2.249,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",device_52,GB,en-GB,succes,session_1001
+2,2026-12-07T10:15:12,user_114,192.0.2.192,"Mozilla/5.0 (Windows NT 10.0 Win64 x64)",device_114,GB,en-GB,succes,session_1002
+3,2026-12-07T10:15:31,user_32,192.0.2.119,"AppleWebKit/537.36 (KHTML, like Gecko)",device_32,US,en-US,failure,
+4,2026-12-07T10:15:50,user_77,192.0.2.80,"Mozilla/5.0 (Android 14; Mobile; rv:121.0) Gecko/121.0 Firefox/121.0",device_77,US,en-US,failure,
+5,2026-12-07T10:15:52,user_80,192.0.2.31,"Mozilla/5.0 (X11; Linux x86_64)",device_80,GB,en-GB,succes,session_1003
+6,2026-12-07T10:15:55,user_54,192.0.2.227,"Mozilla/5.0 (Android 14; Mobile; rv:121.0) Gecko/121.0 Firefox/121.0",device_54,CN,zh-CN,failure,
+7,2026-12-07T10:16:17,user_75,192.0.2.247,"Mozilla/5.0 (X11; Linux x86_64)",device_75,GB,en-GB,failure,
+8,2026-12-07T10:16:36,user_67,192.0.2.225,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",device_67,CN,zh-CN,succes,session_1004
+9,2026-12-07T10:16:47,user_120,192.0.2.221,"Mozilla/5.0 (Android 14; Mobile; rv:121.0) Gecko/121.0 Firefox/121.0",device_120,CN,zh-CN,failure,
+10,2026-12-07T10:16:56,user_27,192.0.2.95,"AppleWebKit/537.36 (KHTML, like Gecko)",device_27,RU,ru-RU,failure,
+11,2026-12-07T10:17:18,user_92,192.0.2.25,"AppleWebKit/537.36 (KHTML, like Gecko)",device_92,DE,de-DE,succes,session_1005
+12,2026-12-07T10:17:29,user_31,192.0.2.187,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)",device_31,US,en-US,failure,
+13,2026-12-07T10:17:38,user_51,192.0.2.120,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)",device_51,DE,de-DE,failure,
+14,2026-12-07T10:17:43,user_86,192.0.2.19,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",device_86,CN,zh-CN,succes,session_1006
+15,2026-12-07T10:18:04,user_39,192.0.2.128,"Mozilla/5.0 (Android 14; Mobile; rv:121.0) Gecko/121.0 Firefox/121.0",device_39,US,en-US,failure,
+16,2026-12-07T10:18:19,user_41,192.0.2.36,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",device_41,US,en-US,failure,
+17,2026-12-07T10:18:49,user_97,192.0.2.64,"Mozilla/5.0 (Windows NT 10.0 Win64 x64)",device_97,RU,ru-RU,succes,session_1007
+18,2026-12-07T10:19:19,user_10,192.0.2.72,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)",device_10,DE,de-DE,failure,
+19,2026-12-07T10:19:20,user_59,192.0.2.196,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)",device_59,RU,ru-RU,failure,
+20,2026-12-07T10:19:35,user_70,192.0.2.158,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",device_70,GB,en-GB,succes,session_1008
+21,2026-12-07T10:19:39,user_117,192.0.2.164,"Mozilla/5.0 (Android 14; Mobile; rv:121.0) Gecko/121.0 Firefox/121.0",device_117,US,en-US,failure,
+22,2026-12-07T10:20:00,user_7,192.0.2.152,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",device_7,DE,de-DE,failure,
+23,2026-12-07T10:20:01,user_111,192.0.2.221,"Mozilla/5.0 (Windows NT 10.0 Win64 x64)",device_111,CN,zh-CN,succes,session_1009
+24,2026-12-07T10:20:10,user_105,192.0.2.148,"AppleWebKit/537.36 (KHTML, like Gecko)",device_105,RU,ru-RU,failure,
+25,2026-12-07T10:20:25,user_113,192.0.2.103,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",device_113,US,en-US,succes,session_1010
+26,2026-12-07T10:20:27,user_20,192.0.2.193,"AppleWebKit/537.36 (KHTML, like Gecko)",device_20,CN,zh-CN,failure,
+27,2026-12-07T10:20:38,user_65,192.0.2.115,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)",device_65,DE,de-DE,succes,session_1011
+28,2026-12-07T10:20:41,user_30,192.0.2.118,"Mozilla/5.0 (Windows NT 10.0 Win64 x64)",device_30,GB,en-GB,failure,
+29,2026-12-07T10:21:05,user_8,192.0.2.183,"Mozilla/5.0 (Windows NT 10.0 Win64 x64)",device_8,RU,ru-RU,succes,session_1012
+30,2026-12-07T10:21:28,user_81,192.0.2.12,"Mozilla/5.0 (X11; Linux x86_64)",device_81,US,en-US,failure,
+31,2026-12-07T10:21:40,user_103,192.0.2.66,"AppleWebKit/537.36 (KHTML, like Gecko)",device_103,CN,zh-CN,succes,session_1013
+32,2026-12-07T10:21:47,user_66,192.0.2.131,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",device_66,DE,de-DE,failure,
+33,2026-12-07T10:22:04,user_15,192.0.2.33,"Mozilla/5.0 (Android 14; Mobile; rv:121.0) Gecko/121.0 Firefox/121.0",device_15,GB,en-GB,succes,session_1014
+34,2026-12-07T10:22:31,user_12,192.0.2.94,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)",device_12,RU,ru-RU,failure,
+35,2026-12-07T10:22:52,user_37,192.0.2.146,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)",device_37,US,en-US,succes,session_1015
+36,2026-12-07T10:22:54,user_6,192.0.2.59,"AppleWebKit/537.36 (KHTML, like Gecko)",device_6,CN,zh-CN,failure,
+37,2026-12-07T10:23:05,user_60,192.0.2.228,"Mozilla/5.0 (Windows NT 10.0 Win64 x64)",device_60,DE,de-DE,succes,session_1016
+38,2026-12-07T10:23:25,user_29,192.0.2.137,"Mozilla/5.0 (Android 14; Mobile; rv:121.0) Gecko/121.0 Firefox/121.0",device_29,GB,en-GB,failure,
+39,2026-12-07T10:23:29,user_33,192.0.2.49,"Mozilla/5.0 (X11; Linux x86_64)",device_33,RU,ru-RU,succes,session_1017
+40,2026-12-07T10:23:36,user_53,192.0.2.174,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",device_53,US,en-US,failure,
